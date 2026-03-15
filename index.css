@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5rem auto;
+    gap: 6rem;
+    background-color: rgb(23, 31, 47);
+    color: rgba(255, 255, 255, 0.6);
+    border-radius: 1rem;
+    width: 50%;
+    padding: 3rem 2rem;
+    height: 400px;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container p {
+    font-size: 4rem;
+    font-weight: 500;
+    line-height: 60%;
+    background-color: black;
+    padding: 1.5rem 3rem;
+}
+
+#home-log {
+    color: rgb(0, 255, 0);
+}
+
+#guest-log {
+    color: magenta;
+}
+
+button {
+    padding: 0.5rem 1.25rem;
+    color: rgba(255, 255, 255, 0.7);
+    -webkit-appearance: none;
+    border: 0.125rem solid rgba(255, 255, 255, 0.251);
+    border-radius: 0.35rem;
+    font-size: 1.125rem;
+}
+
+#home button {
+    background-color: rgb(29, 35, 31);
+}
+
+#guest button {
+    background-color: rgb(35, 23, 35);
+}
